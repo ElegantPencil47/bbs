@@ -209,7 +209,23 @@ header('Location: ' . $_SERVER['REQUEST_URI']);
         .hai{
           color: #A9B2C3;
         }
-         
+
+@font-face {
+  font-family: "saitamaar_light";
+  src: url("https://lunareclipse.onrender.com\saitamaar_light/saitamaar_light.woff2") format("woff2"),
+    url("https://lunareclipse.onrender.com\saitamaar_light/saitamaar_light.woff") format("woff"),
+    url("https://lunareclipse.onrender.com\saitamaar_light/saitamaar_light.ttf") format("ttf");
+  font-display: swap;
+}
+
+.saitamaar_light {
+  font-family: "saitamaar_light";
+  white-space: pre;
+  font-size: 16px;
+  line-height: 18px;
+
+
+		
         a {
           color: #fff;
         }
