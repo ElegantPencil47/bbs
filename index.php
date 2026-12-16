@@ -2,7 +2,7 @@
 $alert = "<script type='text/javascript'>alert('本文書け');</script>";
 $alert2 = "<script type='text/javascript'>alert('本文長すぎ');</script>";
 $alert3 = "<script type='text/javascript'>alert('ロボットチェックしろや');</script>";
-$alert4 = "<script type='text/javascript'>alert('投稿完了');</script>";
+
 
 if (!empty($_SERVER['HTTP_X_FORWARDED_FOR'])) {
 
@@ -150,7 +150,6 @@ header('Location: ' . $_SERVER['REQUEST_URI']);
 }else{
   copy('eclipse.php', $title); 
 	  file_put_contents('posts.txt', $post, FILE_APPEND);
-	  echo $alert4; 
 }
   header('Location: ' . $_SERVER['REQUEST_URI']);
  
@@ -613,7 +612,8 @@ if($last !== $nowtime){
 <script>
 function fetchPosts() {
 
-    fetch('posts.txt')
+    fetch('posts.txt?t=' + new Date().getTime())
+
         .then(response => response.text())
         .then(data => {
 　　　　　　 let kakiko =data;
