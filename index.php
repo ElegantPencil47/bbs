@@ -131,7 +131,7 @@ error_reporting(E_ALL);
 	  
 
 
-file_put_contents('posts.txt', $post, FILE_APPEND);
+
 
 
 
@@ -148,6 +148,7 @@ header('Location: ' . $_SERVER['REQUEST_URI']);
   exit;
 }else{
   copy('eclipse.php', $title); 
+	  file_put_contents('posts.txt', $post, FILE_APPEND);
 }
   header('Location: ' . $_SERVER['REQUEST_URI']);
  
