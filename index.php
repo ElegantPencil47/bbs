@@ -223,6 +223,7 @@ header('Location: ' . $_SERVER['REQUEST_URI']);
   white-space: pre;
   font-size: 16px;
   line-height: 18px;
+	color : black;
 }
 
 		
