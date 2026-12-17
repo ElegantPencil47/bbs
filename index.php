@@ -223,7 +223,7 @@ header('Location: ' . $_SERVER['REQUEST_URI']);
   white-space: pre;
   font-size: 16px;
   line-height: 18px;
-
+}
 
 		
         a {
@@ -593,6 +593,8 @@ btn.textContent = "送信中...";
 <?php
 $posts = file_get_contents('posts.txt');
 $posts = nl2br(htmlspecialchars($posts, ENT_QUOTES, 'UTF-8'));
+$posts = str_replace("AA[","</h3><p class = "saitamaar_light">",$posts);
+$posts = str_replace("]AA","</p><h3>",$posts);
 $posts = str_replace("TEST&lt;a","<a",$posts);
 $posts = str_replace("TEST&lt;/a","</a",$posts);
 $posts = str_replace("TEST&lt;h2","<h2",$posts);
