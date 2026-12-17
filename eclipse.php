@@ -296,6 +296,8 @@ $one = str_replace("&lt;h1&gt","<h1>",$one);
 $posts = str_replace("TEST&lt;/p","</p",$posts);
 $posts = str_replace("&lt;iframe","<iframe",$posts);
 $posts = str_replace("&lt;/iframe","</iframe",$posts);
+$posts = str_replace("AA[","<span class = 'saitamaar_light'>",$posts);
+$posts = str_replace("]AA","</span>",$posts);
 $posts = str_replace("TEST&lt;p","<p",$posts);
 $posts = str_replace("TEST&lt;/h3","</h3",$posts);
 $posts = str_replace("TEST&lt;h3","<h3",$posts);
