@@ -224,6 +224,8 @@ header('Location: ' . $_SERVER['REQUEST_URI']);
       font-size: 16px;
     line-height: 1.15;
     letter-spacing: 0;
+	    margin: 0;
+    padding: 0;
   line-height: 18px;
 	color : black;
 }
