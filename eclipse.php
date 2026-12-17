@@ -180,6 +180,26 @@ display: flex;
 
 
         }
+
+		@font-face {
+  font-family: 'saitamaar_light';
+  src: url("https://lunareclipse.onrender.com/saitamaar_light/saitamaar_light.woff2") format("woff2"),
+    url("https://lunareclipse.onrender.com/saitamaar_light/saitamaar_light.woff") format("woff"),
+    url("https://lunareclipse.onrender.com/saitamaar_light/saitamaar_light.ttf") format("truetype");
+  font-display: swap;
+}
+
+.saitamaar_light {
+  font-family: "saitamaar_light";
+  white-space: pre;
+      font-size: 16px;
+    line-height: 1.0;
+    letter-spacing: 0;
+	    margin: 0;
+    padding: 0;
+  line-height: 18px;
+	color : black;
+}
 	.sample_menu_outer {
 		margin: 5rem auto;
 		}
@@ -343,6 +363,10 @@ const jidou = (location.host + location.pathname).replace(/\.[^/.]+$/, '');
         .then(data => {
 			let kakiko =data;
 			kakiko = kakiko.replaceAll("TEST", "");
+			kakiko = kakiko.replaceAll("AA[", "</h3><p class='saitamaar_light'>");
+            kakiko = kakiko.replaceAll("]AA", "</p><h3>");
+			kakiko = kakiko.replaceAll("&lt;", "<");
+			kakiko = kakiko.replaceAll("<br><br>", "<br>");
             document.getElementById('posts').innerHTML = kakiko;
         })
         .catch(error => console.error('エラーが発生しました:', error));
