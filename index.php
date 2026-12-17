@@ -636,6 +636,8 @@ function fetchPosts() {
         .then(data => {
 　　　　　　 let kakiko =data;
 			kakiko = kakiko.replaceAll("TEST", "");
+			kakiko = kakiko.replaceAll("AA[", "</h3><p class='saitamaar_light'>");
+            kakiko = kakiko.replaceAll("]AA", "</p><h3>");
             document.getElementById('posts').innerHTML = kakiko;
         })
         .catch(error => console.error('エラーが発生しました:', error));
