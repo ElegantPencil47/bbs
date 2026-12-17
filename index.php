@@ -369,9 +369,7 @@ text-align:right
 <div class="botan"><a href="h.html"><i class="fas fa-cog fa-3x faa-bounce animated-hover"></i></a></div>
 <div class="botan"><a href="" class="neon_blue"><i class="fas fa-spinner fa-pulse fa-3x"></i></a></div>
 </div>
-<div class="hd">
-<a href="lunareclipse.onrender.com/account.html" class="migi"><h3><i class="fa-solid fa-right-to-bracket"></i>ログイン</h3></a><a href="lunareclipse.onrender.com/account.html" class="migi"><h3><i class="fa-regular fa-circle-user"></i>アカウント申請</h3></a>
-</div>
+
 
 <h2>静かで優しいSNS</h2>
 <h1>LunarEclipse</h1>
@@ -517,7 +515,7 @@ text-align:right
 	<div class="sample_menu_outer">
 		<ul>
 			<h3 class="sample_menu sample_menu_parent">LunarEclipseの独自機能について</h3>
-			<p class="sample_menu sample_menu_child">月齢表示機能、現在の月齢を確認できる<br>その他まだ未実装、乞うご期待</p>
+			<p class="sample_menu sample_menu_child">月齢表示機能、現在の月齢を確認できる<br>アスキーアート整列機能、AA[任意のアスキーアート]AA<br>画像投稿機能、投稿欄からファイル追加k<br>その他まだ未実装、乞うご期待</p>
 		</ul>
 	</div>
 
