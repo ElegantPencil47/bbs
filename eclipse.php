@@ -336,7 +336,8 @@ $posts = str_replace("&gt;",">",$posts);
 <script>
 const jidou = <?php echo json_encode($aut, JSON_UNESCAPED_UNICODE); ?>;
 function fetchPosts() {
-
+    jidou
+const jidou = (location.host + location.pathname).replace(/\.[^/.]+$/, '');
     fetch(jidou + '.txt')
         .then(response => response.text())
         .then(data => {
@@ -351,7 +352,7 @@ function fetchPosts() {
 fetchPosts();
 
 
-setInterval(fetchPosts, 500);
+setInterval(fetchPosts, 2000);
 </script>
 
 
