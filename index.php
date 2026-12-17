@@ -598,7 +598,6 @@ btn.textContent = "送信中...";
 	<h2>投稿一覧</h2>
 <?php
 $posts = file_get_contents('posts.txt');
-$posts = nl2br(htmlspecialchars($posts, ENT_QUOTES, 'UTF-8'));
 $posts = str_replace("AA[","<span class = 'saitamaar_light'>",$posts);
 $posts = str_replace("]AA","</span>",$posts);
 $posts = str_replace("TEST&lt;a","<a",$posts);
@@ -644,6 +643,7 @@ function fetchPosts() {
 			kakiko = kakiko.replaceAll("TEST", "");
 			kakiko = kakiko.replaceAll("AA[", "</h3><p class='saitamaar_light'>");
             kakiko = kakiko.replaceAll("]AA", "</p><h3>");
+			kakiko = kakiko.replaceAll("&lt;", "<");
 			kakiko = kakiko.replaceAll("<br />
 <br />", "<br>");
             document.getElementById('posts').innerHTML = kakiko;
