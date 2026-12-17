@@ -221,7 +221,9 @@ header('Location: ' . $_SERVER['REQUEST_URI']);
 .saitamaar_light {
   font-family: "saitamaar_light";
   white-space: pre;
-  font-size: 16px;
+      font-size: 16px;
+    line-height: 1.15;
+    letter-spacing: 0;
   line-height: 18px;
 	color : black;
 }
