@@ -431,28 +431,28 @@ text-align:right
                 target.src = "https://lunareclipse.onrender.com/img/8.jpg";
             } else if (currentMoonAgeValue > 7 && currentMoonAgeValue < 8) {
                 messageArea.textContent = "上弦の月";
-                target.src = "https://lunareclipse.onrender.com/img/9.jpg";
+                target.src = "https://lunareclipse.onrender.com/img/8.jpg";
             } else if (currentMoonAgeValue > 8 && currentMoonAgeValue < 9) {
                 messageArea.textContent = "十三夜の月";
-                target.src = "https://lunareclipse.onrender.com/img/10.jpg";
+                target.src = "https://lunareclipse.onrender.com/img/8.jpg";
             } else if (currentMoonAgeValue > 9 && currentMoonAgeValue < 10) {
                 messageArea.textContent = "十三夜の月";
-                target.src = "https://lunareclipse.onrender.com/img/10.jpg";
+                target.src = "https://lunareclipse.onrender.com/img/9.jpg";
             } else if (currentMoonAgeValue > 10 && currentMoonAgeValue < 11) {
                 messageArea.textContent = "十三夜の月";
-                target.src = "https://lunareclipse.onrender.com/img/11.jpg";
+                target.src = "https://lunareclipse.onrender.com/img/10.jpg";
             } else if (currentMoonAgeValue > 11 && currentMoonAgeValue < 12) {
                 messageArea.textContent = "十三夜の月";
-                target.src = "https://lunareclipse.onrender.com/img/12.jpg";
+                target.src = "https://lunareclipse.onrender.com/img/11.jpg";
             } else if (currentMoonAgeValue > 12 && currentMoonAgeValue < 13) {
                 messageArea.textContent = "十三夜の月";
-                target.src = "https://lunareclipse.onrender.com/img/13.jpg";
+                target.src = "https://lunareclipse.onrender.com/img/12.jpg";
             } else if (currentMoonAgeValue > 13 && currentMoonAgeValue < 14) {
                 messageArea.textContent = "小望月";
-                target.src = "https://lunareclipse.onrender.com/img/14.jpg";
+                target.src = "https://lunareclipse.onrender.com/img/13.jpg";
             } else if (currentMoonAgeValue > 14 && currentMoonAgeValue < 15) {
-                messageArea.textContent = "";
-                target.src = "https://lunareclipse.onrender.com/img/15.jpg";
+                messageArea.textContent = "小望月";
+                target.src = "https://lunareclipse.onrender.com/img/14.jpg";
             } else if (currentMoonAgeValue > 15 && currentMoonAgeValue < 16) {
                 messageArea.textContent = "満月";
                 target.src = "https://lunareclipse.onrender.com/img/15.jpg";
