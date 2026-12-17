@@ -105,7 +105,7 @@ echo $alert3;
   ini_set('display_errors', 1);
 error_reporting(E_ALL);
   $comment = $_POST['comment'];
-$comment = str_replace(["\r\n", "\r", "\n"], "<br>", $comment);	
+$comment = str_replace(["\r\n", "\r", "\n"], "TEST<br>", $comment);	
   $log = $comment . $name . "\n";
   $time = date('Y-m-d H:i:s');
   $post = 'TEST<div class="user">TEST<a href="' . $title . '">TEST<h2 class="moji">' . $comment . 'TEST</h2>TEST</a>TEST<p class="hai">' . $name .'TEST</p>TEST<p class="neon">' . $ip . 'TEST</div>' . "\n" . 'TEST<i class="fa-solid fa-thumbs-up">TEST</i>TEST<i class="fa-solid fa-download">TEST</i>TEST<i class="fa-solid fa-arrow-up-from-bracket">TEST</i>TEST</p>TEST<hr style="border: 2px solid #A9B2C3;">' . "\n";
@@ -598,6 +598,7 @@ btn.textContent = "送信中...";
 	<h2>投稿一覧</h2>
 <?php
 $posts = file_get_contents('posts.txt');
+$posts = htmlspecialchars($posts, ENT_QUOTES, 'UTF-8');
 $posts = str_replace("AA[","<span class = 'saitamaar_light'>",$posts);
 $posts = str_replace("]AA","</span>",$posts);
 $posts = str_replace("TEST&lt;a","<a",$posts);
