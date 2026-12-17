@@ -215,7 +215,7 @@ header('Location: ' . $_SERVER['REQUEST_URI']);
   font-family: 'saitamaar_light';
   src: url("https://lunareclipse.onrender.com/saitamaar_light/saitamaar_light.woff2") format("woff2"),
     url("https://lunareclipse.onrender.com/saitamaar_light/saitamaar_light.woff") format("woff"),
-    url("https://lunareclipse.onrender.com/saitamaar_light/saitamaar_light.ttf") format("ttf");
+    url("https://lunareclipse.onrender.com/saitamaar_light/saitamaar_light.ttf") format("truetype");
   font-display: swap;
 }
 
